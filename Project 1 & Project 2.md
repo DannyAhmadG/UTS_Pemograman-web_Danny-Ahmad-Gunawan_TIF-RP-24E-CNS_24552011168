@@ -1,4 +1,4 @@
-# UTS_Pemograman-Mobile_Danny-Ahmad-Gunawan_TIF-RP-24E-CNS_24552011168
+# UTS_Pemograman-Web_Danny-Ahmad-Gunawan_TIF-RP-24E-CNS_24552011168
 
 # Project 1
 <img width="1339" height="546" alt="image" src="https://github.com/user-attachments/assets/69b50b0d-3767-417e-8bf7-54f3b1429e32" />
